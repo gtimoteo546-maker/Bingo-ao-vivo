@@ -1,0 +1,8 @@
+{
+  "name": "Bingo Ao Vivo",
+  "description": "A high-performance live bingo application with real-time synchronization between Admin and Viewer displays, featuring AI-powered background generation and quick assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
